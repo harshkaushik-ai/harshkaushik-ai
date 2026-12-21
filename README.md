@@ -20,11 +20,10 @@
 const harsh = {
   role: "Software Developer",
   education: "BTech Student 🎓",
-  experience: "7 months @ Itsybizz Ai Pvt Ltd",
+  experience: "9 months @ Itsybizz Ai Pvt Ltd",
   builds: ["Production automation software", "Custom software",
            "Scalable APIs", "React dashboards"],
   focus: ["Stronger React", "Full-stack MERN", "Clean, maintainable code"],
-  openTo: ["Internships", "Entry-level web dev roles"],
 };
 ```
 
