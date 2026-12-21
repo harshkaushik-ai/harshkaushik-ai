@@ -29,7 +29,7 @@ const harsh = {
 
 ## 💼 Experience
 
-**Full Stack Developer · Itsybizz Ai Pvt Ltd** *(7 months)*
+**Full Stack Developer · Itsybizz Ai Pvt Ltd** *(9 months)*
 
 - ⚙️ Built scalable production automation software and custom software
 - 🔌 Developed scalable APIs and worked on system design
